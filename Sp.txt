@@ -92,3 +92,4 @@ Expected observations:
 - The Deployment returns to two ready replicas.
 - The deleted Pod has been replaced by a new Pod.
 - The Service endpoints include the two ready backend Pods again.
+---------------------------------------------------------------------------------------
